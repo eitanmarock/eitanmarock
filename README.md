@@ -23,4 +23,4 @@ Electrical & Electronic Engineering graduate (B.Sc., Ariel University, 2026) wit
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/eitan-marock/) · marockeitan@gmail.com
+[LinkedIn](https://www.linkedin.com/in/eitan-marock/) 
