@@ -1,6 +1,6 @@
 # Hi, I'm Eitan Marock
 
-Electrical & Electronic Engineering graduate (B.Sc., Ariel University, 2026) with a **Major in Computers** and a **Minor in Signal Processing**. Looking for a full-time position in FPGA, RTL design and verification.
+Electrical & Electronic Engineering graduate (B.Sc., Ariel University, 2026) with a **Major in Computers** and a **Minor in Signal Processing**. Looking for a full-time position.
 
 ## Projects
 
